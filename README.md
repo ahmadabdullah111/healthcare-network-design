@@ -1,7 +1,7 @@
 # 🏨 Health Care Network Design
 
 This project represents a scalable and secure network infrastructure for a healthcare facility, simulated using Cisco Packet Tracer. The network is tailored for small to mid-sized clinics or health centers.
-
+..............
 ---
 
 ## 📌 Objective
